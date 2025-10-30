@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อจังหวัดหนองคาย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: linear-gradient(135deg, #e6f5e6, #cce8cc);
+      color: #131212;
+    }
+
+    header {
+      background-color: #0c6386;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    header h1 { font-size: 2.2em; margin-bottom: 5px; }
+    header p { font-size: 1em; color: #cde3c7; }
+
+    nav {
+      background-color: #087f7d;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 25px;
+      transition: 0.3s;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #0b5161;
+      border-radius: 5px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #06410b;
+      font-size: 2em;
+    }
+
+    .contact-container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .contact-info {
+      margin-bottom: 30px;
+      line-height: 1.8em;
+      font-size: 1em;
+    }
+
+    .contact-info strong {
+      color: #099620;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-family: 'Kanit', sans-serif;
+      font-size: 1em;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #099620;
+      outline: none;
+      box-shadow: 0 0 5px rgba(9,150,32,0.3);
+    }
+
+    textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    button {
+      background-color:#087f7d;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #087f7d;
+    }
+
+    footer {
+      background-color:#087f7d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95em;
+      margin-top: 50px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      h2 { font-size: 1.6em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ติดต่อจังหวัดหนองคาย</h1>
+    <p>สอบถามข้อมูลเพิ่มเติมหรือเสนอแนะการท่องเที่ยวได้ที่นี่</p>
+  </header>
+
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="about.html">เกี่ยวกับจังหวัด</a>
+    <a href="travel.html">สถานที่ท่องเที่ยว</a>
+    <a href="news.html">ข่าวประชาสัมพันธ์</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </nav>
+
+  <main>
+    <h2>📞 ติดต่อเรา 📞</h2>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><strong>สำนักงานจังหวัดหนองคาย</strong><br>
+        ศาลากลางจังหวัดหนองคาย ถนนมิตรภาพ ตำบลในเมือง อำเภอเมืองหนองคาย จังหวัดหนองคาย 43000<br>
+        โทรศัพท์: 042-411-234<br>
+        อีเมล: <a href="mailto:info@nongkhai.go.th">info@nongkhai.go.th</a></p>
+      </div>
+
+      <form action="#" method="post">
+        <label for="name">ชื่อ-นามสกุล:</label>
+        <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required>
+
+        <label for="email">อีเมล:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+        <label for="message">ข้อความ:</label>
+        <textarea id="message" name="message" placeholder="พิมพ์ข้อความของคุณที่นี่..." required></textarea>
+
+        <button type="submit">ส่งข้อความ</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2568 เว็บไซต์จังหวัดหนองคาย | จัดทำโดยนักศึกษาปี 1💚
+  </footer>
+
+</body>
+</html>

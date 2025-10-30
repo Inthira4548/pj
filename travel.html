@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สถานที่ท่องเที่ยวจังหวัดหนองคาย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: linear-gradient(135deg, #e6f5e6, #cce8cc);
+      color: #131212;
+    }
+
+    header {
+      background-color: #087f7d;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    header h1 { font-size: 2.2em; margin-bottom: 5px; }
+    header p { font-size: 1em; color: #cde3c7; }
+
+    nav {
+      background-color: #08717f;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 25px;
+      transition: 0.3s;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color:#087f7d;
+      border-radius: 5px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #06410b;
+      font-size: 2em;
+    }
+
+    .place-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .place-card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .place-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .place-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .place-info {
+      padding: 20px;
+      color: #333;
+    }
+
+    .place-info h3 {
+      color: #087f7d;
+      margin-bottom: 10px;
+      font-size: 1.3em;
+    }
+
+    .place-info p {
+      font-size: 1em;
+      line-height: 1.6em;
+    }
+
+    footer {
+      background-color:#087f7d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95em;
+      margin-top: 50px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      h2 { font-size: 1.6em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>สถานที่ท่องเที่ยวจังหวัดหนองคาย</h1>
+    <p>ดินแดนแห่งพญานาค และวิวแม่น้ำโขงสุดงดงาม</p>
+  </header>
+
+ <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="about.html">เกี่ยวกับจังหวัด</a>
+    <a href="travel.html">สถานที่ท่องเที่ยว</a>
+    <a href="news.html">ข่าวประชาสัมพันธ์</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </nav>
+
+  <main>
+    <h2>🌿 สถานที่ท่องเที่ยวแนะนำ 🌿</h2>
+
+    <div class="place-grid">
+
+      <div class="place-card">
+        <img src="bb.jpg" alt="บั้งไฟพญานาค">
+        <div class="place-info">
+          <h3>บั้งไฟพญานาค</h3>
+          <p>ปรากฏการณ์ลูกไฟลอยขึ้นจากแม่น้ำโขงในคืนวันออกพรรษา เป็นตำนานอันโด่งดังของหนองคาย ที่ดึงดูดนักท่องเที่ยวทุกปี</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="pp.jpg" alt="วัดโพธิ์ชัย">
+        <div class="place-info">
+          <h3>วัดโพธิ์ชัย</h3>
+          <p>วัดคู่บ้านคู่เมืองหนองคาย เป็นที่ประดิษฐานหลวงพ่อพระใส พระพุทธรูปศักดิ์สิทธิ์ที่ชาวหนองคายนับถือมายาวนาน</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="ss.jpg" alt="ศาลาแก้วกู่">
+        <div class="place-info">
+          <h3>ศาลาแก้วกู่</h3>
+          <p>สวนประติมากรรมขนาดใหญ่รวมเรื่องราวทางพุทธศาสนาและศาสนาฮินดู มีรูปปั้นพญานาคและเทพเจ้าต่าง ๆ ให้ชมมากมาย</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="sp.jpg" alt="สะพานมิตรภาพไทย-ลาว">
+        <div class="place-info">
+          <h3>สะพานมิตรภาพไทย-ลาว</h3>
+          <p>เชื่อมโยงระหว่างไทยกับลาว เป็นจุดชมวิวแม่น้ำโขงที่สวยงาม เหมาะสำหรับถ่ายรูปและเดินทางต่อไปนครเวียงจันทน์</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2568 เว็บไซต์จังหวัดหนองคาย | จัดทำโดยนักศึกษาปี 1 💚
+  </footer>
+
+</body>
+</html>

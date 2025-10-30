@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>จังหวัดหนองคาย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent-1:#0b6e6b;
+      --accent-2:#ffb547;
+      --bg:#f6fbfc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      font-family: 'Kanit', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: linear-gradient(180deg,var(--bg),#eaf7f6);
+      color: #1e1e1e;
+      font-family: 'Kanit', sans-serif;
+    }
+
+    header {
+      background: linear-gradient(135deg,var(--accent-1),#087f7d);
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    header h1 { font-weight: 800; font-size: 2.2em; margin-bottom: 6px; }
+    header p { color: #d6fff9; }
+
+    nav {
+      background-color: #0b6e6b;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 24px;
+      transition: 0.3s;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #095e5c;
+      border-radius: 8px;
+    }
+
+    .banner {
+      background: url('2.jpg') center/cover no-repeat;
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+      color: white;
+    }
+
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.35);
+    }
+
+    .banner-content {
+      position: relative;
+      background: rgba(11,110,107,0.8);
+      padding: 30px 50px;
+      border-radius: 20px;
+      font-size: 2em;
+      font-weight: 700;
+      border: 3px solid var(--accent-2);
+      box-shadow: 0 0 25px rgba(255,181,71,0.4);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .content-box {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 30px;
+      box-shadow: 0 8px 20px rgba(12,50,50,0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .content-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(12,50,50,0.12);
+    }
+
+    .content-box h3 {
+      color: var(--accent-1);
+      margin-bottom: 12px;
+      font-size: 1.4em;
+    }
+
+    footer {
+      background: linear-gradient(135deg,var(--accent-1),#087f7d);
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.95em;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent-1);
+      color: white;
+      padding: 12px 22px;
+      border-radius: 10px;
+      margin-top: 18px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #095e5c;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>เว็บไซต์ทางการจังหวัดหนองคาย</h1>
+    <p>ประชาสัมพันธ์ | ข่าวสาร | ท่องเที่ยว | บริการประชาชน</p>
+  </header>
+
+   <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="about.html">เกี่ยวกับจังหวัด</a>
+    <a href="travel.html">สถานที่ท่องเที่ยว</a>
+    <a href="news.html">ข่าวประชาสัมพันธ์</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </nav>
+
+  <section class="banner">
+    <div class="banner-content">
+      ยินดีต้อนรับสู่จังหวัดหนองคาย
+    </div>
+  </section>
+
+  <main>
+    <div class="content-box">
+      <h3>เกี่ยวกับจังหวัดหนองคาย</h3>
+      <p>
+        หนองคาย เป็นจังหวัดในภาคตะวันออกเฉียงเหนือตอนบนของประเทศไทย มีอาณาเขตติดต่อกับจังหวัดบึงกาฬ จังหวัดสกลนคร จังหวัดอุดรธานี และจังหวัดเลย 
+        และยังมีชายแดนติดต่อกับนครหลวงเวียงจันทน์ และแขวงบอลิคำไซของประเทศลาว 
+        จังหวัดหนองคายมีพื้นที่แคบแต่ยาว และมีชื่อเสียงด้านวัฒนธรรมและการท่องเที่ยว 
+        โดยเฉพาะการชมบั้งไฟพญานาคในเทศกาลวันออกพรรษา
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2568 เว็บไซต์จังหวัดหนองคาย | จัดทำโดยนักศึกษาปี 1
+  </footer>
+
+  
+
+</body>
+</html>

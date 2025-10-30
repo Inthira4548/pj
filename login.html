@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>เข้าสู่ระบบ — จังหวัดหนองคาย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent-1:#0b6e6b;
+      --accent-2:#ffb547;
+      --bg:#f6fbfc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      font-family: 'Kanit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg),#eaf7f6);display:flex;align-items:center;justify-content:center;padding:32px}
+    .wrap{max-width:980px;width:100%;display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+
+    .visual{padding:32px;border-radius:18px;background:linear-gradient(135deg,rgba(11,110,107,0.06),rgba(255,181,71,0.05));box-shadow:0 10px 30px rgba(10,30,30,0.05);text-align:center}
+    .hero-title{font-size:28px;font-weight:800;color:var(--accent-1);margin:0 0 8px}
+    .hero-sub{color:var(--muted);margin:0 0 18px}
+    .scenery{width:100%;max-height:360px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .scenery img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1)}
+    .info-cards{display:flex;gap:14px;margin-top:18px;justify-content:center}
+    .card{flex:1;background:rgba(255,255,255,0.9);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(12,50,50,0.04)}
+    .card h4{margin:0 0 6px;font-size:14px;color:var(--accent-1)}
+    .card p{margin:0;color:var(--muted);font-size:13px}
+
+    .panel{background:var(--card);padding:28px;border-radius:16px;box-shadow:0 14px 38px rgba(12,50,50,0.06)}
+    .logo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .logo .badge{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent-1),#087f7d);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:18px;box-shadow:0 6px 18px rgba(8,127,125,0.16)}
+    .logo h2{margin:0;font-size:18px}
+    .logo p{margin:0;color:var(--muted);font-size:13px}
+
+    label{display:block;font-size:13px;color:#374151;margin-bottom:6px}
+    input[type="text"],input[type="password"],input[type="email"]{width:100%;padding:12px 14px;border:1px solid #e6eef0;border-radius:10px;font-size:15px}
+    .actions{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+    .btn{background:var(--accent-1);color:white;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .ghost{background:transparent;border:1px solid #e6eef0;padding:9px 12px;border-radius:10px;cursor:pointer}
+    .muted{color:var(--muted);font-size:13px}
+    .socials{display:flex;gap:10px;margin-top:16px}
+    .socials button{flex:1;padding:9px;border-radius:10px;border:1px solid #eef6f5;background:transparent;cursor:pointer}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    @media(max-width:880px){
+      .wrap{grid-template-columns:1fr;}
+      .visual{order:2}
+      .panel{order:1}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="visual">
+      <h1 class="hero-title">ยินดีต้อนรับสู่ หนองคาย</h1>
+      <p class="hero-sub">เข้าสู่ระบบเพื่อใช้งานบริการของจังหวัด — ข้อมูลท่องเที่ยว ข่าวสาร และบริการออนไลน์</p>
+      <div class="scenery">
+        <img src="10437-1.jpg" alt="ภาพแม่น้ำโขง จังหวัดหนองคาย" />
+      </div>
+      <div class="info-cards">
+        <div class="card">
+          <h4>สถานที่เด่น</h4>
+          <p>ถนนคนเดิน, วัดโพธิ์ชัย, พญานาคริมโขง</p>
+        </div>
+        <div class="card">
+          <h4>เทศกาล</h4>
+          <p>ประเพณีไหลเรือไฟ และเทศกาลวัฒนธรรมท้องถิ่น</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="logo">
+        <div class="badge">NK</div>
+        <div>
+          <h2>เข้าสู่ระบบ — จังหวัดหนองคาย</h2>
+          <p>เข้าสู่ระบบด้วยบัญชีผู้ใช้ของคุณ</p>
+        </div>
+      </div>
+
+      <form id="loginForm" onsubmit="return handleLogin(event)">
+        <div style="margin-bottom:12px">
+          <label for="email">อีเมล หรือ ชื่อผู้ใช้</label>
+          <input id="email" type="text" placeholder="example@nongkhai.go.th" required />
+        </div>
+
+        <div style="margin-bottom:6px">
+          <label for="password">รหัสผ่าน</label>
+          <div style="position:relative">
+            <input id="password" type="password" placeholder="••••••••" required />
+            <button type="button" aria-label="แสดง/ซ่อนรหัสผ่าน" onclick="togglePw()" class="ghost" style="position:absolute;right:6px;top:6px;font-weight:700">แสดง</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <label class="muted"><input type="checkbox" id="remember" style="margin-right:8px"/> จำฉันไว้</label>
+          <a href="#" class="muted" style="text-decoration:none">ลืมรหัสผ่าน?</a>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:10px">
+          <button type="button" onclick="login()">เข้าสู่ระบบ</button>
+
+<script>
+  function login() {
+    
+    window.location.href = "index.html"; 
+  }
+</script>
+
+          <button type="button" class="ghost" onclick="guest()">เข้าสู่ระบบชั่วคราว</button>
+        </div>
+
+        <p class="footer">ยังไม่มีบัญชี? <a href="#">สมัครสมาชิก</a> • ใช้งานตามข้อกำหนดของจังหวัด</p>
+      </form>
+
+      <script>
+        function togglePw(){
+          const p = document.getElementById('password');
+          const btn = event.currentTarget || this;
+          if(p.type === 'password'){ p.type = 'text'; btn.innerText = 'ซ่อน'; }
+          else { p.type = 'password'; btn.innerText = 'แสดง'; }
+        }
+        function handleLogin(e){
+          e.preventDefault();
+          const em = document.getElementById('email').value.trim();
+          const pw = document.getElementById('password').value;
+          if(!em || !pw){ alert('กรุณากรอกข้อมูลให้ครบถ้วน'); return false; }
+          if(em.includes('@') && !/^\S+@\S+\.\S+$/.test(em)){
+            alert('รูปแบบอีเมลไม่ถูกต้อง'); return false;
+          }
+          alert('เข้าสู่ระบบสำเร็จ (ตัวอย่าง) — ยินดีต้อนรับ ' + em);
+          return false;
+        }
+        function guest(){
+          alert('เข้าสู่ระบบแบบชั่วคราว — ผู้เยี่ยมชม');
+        }
+      </script>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ข่าวประชาสัมพันธ์จังหวัดหนองคาย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: linear-gradient(135deg, #e6f5e6, #cce8cc);
+      color: #131212;
+    }
+
+    header {
+      background-color:#087f7d;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    header h1 { font-size: 2.2em; margin-bottom: 5px; }
+    header p { font-size: 1em; color: #cde3c7; }
+
+    nav {
+      background-color: #087f7d;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 25px;
+      transition: 0.3s;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #276e11;
+      border-radius: 5px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #06410b;
+      font-size: 2em;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: 0.3s;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .news-card img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .news-info {
+      padding: 20px;
+      flex: 1;
+    }
+
+    .news-info h3 {
+      color: #099620;
+      margin-bottom: 8px;
+      font-size: 1.3em;
+    }
+
+    .news-info p {
+      font-size: 1em;
+      line-height: 1.6em;
+      color: #333;
+    }
+
+    .date {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color:#087f7d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95em;
+      margin-top: 50px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .news-card {
+        flex-direction: column;
+      }
+      .news-card img {
+        width: 100%;
+        height: 220px;
+      }
+      h2 { font-size: 1.6em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ข่าวประชาสัมพันธ์จังหวัดหนองคาย</h1>
+    <p>อัปเดตกิจกรรมและข่าวสารล่าสุดจากจังหวัดหนองคาย</p>
+  </header>
+
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="about.html">เกี่ยวกับจังหวัด</a>
+    <a href="travel.html">สถานที่ท่องเที่ยว</a>
+    <a href="news.html">ข่าวประชาสัมพันธ์</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </nav>
+
+  <main>
+    <h2>📰 ข่าวล่าสุดจากจังหวัดหนองคาย 📰</h2>
+
+    <div class="news-list">
+
+      <div class="news-card">
+        <img src="bb.jpg" alt="งานบั้งไฟพญานาค">
+        <div class="news-info">
+          <div class="date">วันที่ 20 ตุลาคม 2568</div>
+          <h3>เตรียมจัดงานบั้งไฟพญานาค ประจำปี 2568 อย่างยิ่งใหญ่</h3>
+          <p>จังหวัดหนองคายจัดงานประเพณีบั้งไฟพญานาคบริเวณริมแม่น้ำโขง อำเภอโพนพิสัย มีกิจกรรมแสงสีเสียง การแสดงพื้นบ้าน และร้านค้าชุมชนมากมายตลอดงาน</p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="pp.jpg" alt="วัดโพธิ์ชัย">
+        <div class="news-info">
+          <div class="date">วันที่ 15 กันยายน 2568</div>
+          <h3>ขอเชิญร่วมงานบุญออกพรรษาที่วัดโพธิ์ชัย</h3>
+          <p>วัดโพธิ์ชัยจัดงานทำบุญออกพรรษา มีพิธีตักบาตรเทโว การแสดงศิลปวัฒนธรรมพื้นบ้าน และตลาดสินค้าชุมชน ตั้งแต่เวลา 07.00 น. เป็นต้นไป</p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="sp.jpg" alt="สะพานมิตรภาพไทย-ลาว">
+        <div class="news-info">
+          <div class="date">วันที่ 5 สิงหาคม 2568</div>
+          <h3>เปิดจุดชมวิวใหม่บริเวณสะพานมิตรภาพไทย-ลาว</h3>
+          <p>เทศบาลเมืองหนองคายปรับปรุงพื้นที่ริมโขงให้เป็นแหล่งพักผ่อนหย่อนใจแห่งใหม่ พร้อมมุมถ่ายภาพและร้านกาแฟวิวแม่น้ำโขงสุดสวยงาม</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2568 เว็บไซต์จังหวัดหนองคาย | จัดทำโดยนักศึกษาปี 1 💚
+  </footer>
+
+</body>
+</html>
